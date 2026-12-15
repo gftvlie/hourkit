@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 34'%3E%3Cpath d='M1 2H29L15 17 29 32H1L15 17Z' fill='%23e7430c'/%3E%3C/svg%3E"
+    />
+    <title>HourKit — 一小时建站，按计划更新</title>
+    <meta
+      name="description"
+      content="从一个域名开始，体验 HourKit 中文建站工具包。生成首版首页、搜索优化建议和七天内容计划，使用 GitHub 与 Cloudflare 按计划发布。"
+    />
+    <link rel="stylesheet" href="demo.css" />
+    <script src="kit.js" defer></script>
+    <script src="demo.js" defer></script>
+  </head>
+  <body>
+    <header class="wrap">
+      <a class="brand" href="#top"
+        ><svg aria-hidden="true" width="30" height="34" viewBox="0 0 30 34">
+          <path d="M1 2H29L15 17 29 32H1L15 17Z" fill="currentColor" />
+          <path d="M1 2H29L15 17Z" fill="#fc531b" /></svg
+        >HourKit</a
+      >
+      <nav>
+        <a href="#flow">上线流程</a><a href="#lab">建站体验</a
+        ><a href="#faq">常见问题</a>
+      </nav>
+      <a class="pill" href="#start">快速开始 <span>↗</span></a>
+    </header>
+    <main id="top">
+      <section class="hero wrap">
+        <div class="copy">
+          <div class="eyebrow">
+            <i></i> HOURKIT &nbsp;/&nbsp; 建站工具包 &nbsp; 01
+          </div>
+          <h1>买好域名，<br /><em>一小时</em>建站。</h1>
+          <p>
+            把一个想法变成可以访问的网站。生成首版内容，接入统计与搜索，再按你的日程自动发布更新。
+          </p>
+          <div class="actions">
+            <a class="cta" href="#lab">试做我的网站 <span>↗</span></a
+            ><a class="plain" href="#flow">看上线流程 ↓</a>
+          </div>
+        </div>
+        <div class="art">
+          <svg
+            viewBox="0 0 520 480"
+            role="img"
+            aria-label="一架纸飞机沿着刻有六十分钟的轨道飞越地球"
+          >
+            <defs>
+              <clipPath id="disk"><circle r="148" /></clipPath>
+              <pattern
+                id="grid"
+                width="22"
+                height="22"
+                patternUnits="userSpaceOnUse"
+              >
+                <circle cx="2" cy="2" r="1" fill="#c8c8be" />
+              </pattern>
+              <path
+                id="ticks"
+                d="M0 -195V-189 M20 -194l-.6 5 M40 -191l-1 5 M60 -186l-1.6 5 M79 -178l-2 5 M97 -169l-3 5 M114 -158l-3 4 M130 -145l-3 4 M145 -130l-4 3 M158 -114l-4 3 M169 -97l-5 3 M178 -79l-5 2 M186 -60l-5 1.6 M191 -40l-5 1 M194 -20l-5 .6"
+              />
+              <g id="spark">
+                <path d="M0 -15Q1 0 14 0Q1 1 0 15Q-1 1 -14 0Q-1 0 0 -15" />
+              </g>
+            </defs>
+            <rect width="520" height="480" fill="url(#grid)" />
+            <g transform="translate(260 240)" stroke="currentColor" fill="none">
+              <circle r="201" stroke="#b9b9af" />
+              <circle r="178" stroke="#d1d1c7" stroke-dasharray="2 5" />
+              <g stroke-width="1.5">
+                <use href="#ticks" />
+                <use href="#ticks" transform="rotate(90)" />
+                <use href="#ticks" transform="rotate(180)" />
+                <use href="#ticks" transform="rotate(270)" />
+              </g>
+              <g
+                stroke="none"
+                fill="currentColor"
+                text-anchor="middle"
+                font-family="monospace"
+                font-size="14"
+              >
+                <text y="-211">60</text>
+                <text x="221" y="5">15</text>
+                <text y="224">30</text>
+                <text x="-221" y="5">45</text>
+              </g>
+              <g transform="rotate(-23)">
+                <ellipse
+                  rx="246"
+                  ry="70"
+                  stroke-width="2"
+                  stroke-dasharray="6 5"
+                />
+                <circle r="148" fill="#ff5a23" stroke-width="2" />
+                <g clip-path="url(#disk)" stroke="#48200e" stroke-width="1.2">
+                  <ellipse rx="137" ry="148" />
+                  <ellipse rx="106" ry="148" />
+                  <ellipse rx="58" ry="148" />
+                  <path d="M0 -148V148" />
+                  <path
+                    d="M-148 0H148 M-142 -45Q0 -12 142 -45 M-121 -86Q0 -31 121 -86 M-85 -122Q0 -73 85 -122 M-46 -141Q0 -118 46 -141 M-143 40Q0 80 143 40 M-123 81Q0 129 123 81 M-93 115Q0 158 93 115 M-53 138Q0 157 53 138"
+                  />
+                </g>
+                <path
+                  d="M-153 -55C-325 -14 -248 70 0 70S310 -15 152 -55"
+                  stroke="#faf8ef"
+                  stroke-width="8"
+                />
+                <path
+                  d="M-153 -55C-325 -14 -248 70 0 70S310 -15 152 -55"
+                  stroke-width="2.4"
+                />
+                <circle cx="-192" cy="43" r="9" fill="currentColor" />
+              </g>
+              <g
+                transform="translate(66 -102) rotate(-15)"
+                stroke-width="3"
+                stroke-linejoin="round"
+              >
+                <path d="M-48 -31L145 -68 22 54 4 5Z" fill="#fffdf5" />
+                <path d="M4 5L145 -68 28 22 2 55Z" fill="currentColor" />
+                <path d="M2 55L28 22 47 32Z" fill="#fffdf5" />
+                <path d="M145 -68L58 63 20 16Z" fill="#fffdf5" />
+              </g>
+              <g fill="currentColor" stroke="none">
+                <use
+                  href="#spark"
+                  transform="translate(-162 -136) scale(1.35)"
+                />
+                <use
+                  href="#spark"
+                  transform="translate(-132 -159) scale(.62)"
+                />
+                <use href="#spark" transform="translate(173 125)" />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </section>
+      <section id="flow" class="wrap">
+        <div class="rule">
+          <b>01 / 上线流程</b
+          ><span>目标用时 60 分钟 · 需提前准备账号与域名</span>
+        </div>
+        <div class="steps">
+          <article>
+            <time>00 — 10 min</time>
+            <h3>接入域名</h3>
+            <p>
+              核对域名和账号权限，建立 Cloudflare
+              区域，在注册商处确认域名服务器。
+            </p>
+          </article>
+          <article>
+            <time>10 — 30 min</time>
+            <h3>生成第一版</h3>
+            <p>
+              输入受众和想法，预览首页与问答。确认事实与来源后，保存到独立的
+              GitHub 私有仓库。
+            </p>
+          </article>
+          <article>
+            <time>30 — 45 min</time>
+            <h3>部署与验收</h3>
+            <p>
+              绑定 Workers 自定义域名，检查 HTTPS、网页、爬虫规则和站点地图。
+            </p>
+          </article>
+          <article>
+            <time>45 — 60 min</time>
+            <h3>接入统计与搜索</h3>
+            <p>
+              授权后创建 GA4 数据流，提交 Search
+              Console。每日检查排期，有变化再发布。
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="lab">
+        <div class="wrap">
+          <div class="rule">
+            <b>02 / 建站体验</b><span>本地生成 · 不上传输入内容</span>
+          </div>
+          <h2>给你的想法一个首页。</h2>
+          <div class="work">
+            <form id="brief" autocomplete="off">
+              <label
+                >网站类型<select name="type" id="type">
+                  <option value="guide">主题指南</option>
+                  <option value="local">本地服务</option>
+                  <option value="tools">工具导航</option>
+                  <option value="studio">作品集</option>
+                </select></label
+              >
+              <div class="pair">
+                <label
+                  >域名<input
+                    name="domain"
+                    required
+                    value="garden.example" /></label
+                ><label
+                  >网站名称<input
+                    name="name"
+                    maxlength="40"
+                    required
+                    value="一米花园"
+                /></label>
+              </div>
+              <label
+                >目标读者<input
+                  name="audience"
+                  maxlength="80"
+                  required
+                  value="没有院子的种植新手"
+              /></label>
+              <label
+                >用一句话介绍网站<textarea
+                  name="idea"
+                  maxlength="140"
+                  rows="2"
+                  required
+                >
+在一平方米的阳台上，种出第一盆香草</textarea>
+              </label>
+              <button class="cta">生成首版与七天计划 <span>↗</span></button>
+              <small role="alert"></small>
+            </form>
+            <div class="paper">
+              <div class="tabs">
+                <button aria-pressed="true">首页草稿</button
+                ><button aria-pressed="false">SEO / GEO</button
+                ><button aria-pressed="false">七天选题</button>
+              </div>
+              <div id="result" aria-live="polite"></div>
+              <button id="save">下载草稿 site.json ↓</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="start">
+        <div class="rule">
+          <b>03 / 快速开始</b><span>Node.js 22+ · Git · 可选 GitHub CLI</span>
+        </div>
+        <div class="split">
+          <h2>在本机试运行。</h2>
+          <div>
+            <p>
+              在项目根目录运行以下命令。把上面下载的草稿放到项目根目录，跳过初始化即可预览。
+            </p>
+            <pre><code>npm ci
+npm run init -- --domain garden.example
+npm run preview</code></pre>
+            <p>
+              也可以让编程助手读取仓库的
+              SKILL.md，给出域名和想法，让它根据真实材料完善草稿。发布前再核对域名、内容与授权。
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="faq">
+        <div class="rule"><b>04 / 常见问题</b></div>
+        <details>
+          <summary>没有 GitHub 或 Cloudflare 账号怎么办？</summary>
+          <p>
+            先在本机完成预览。由域名持有人注册两个账号、验证邮箱并保管恢复方式。需要统计和搜索时，再由持有人登录
+            Google 并授权。
+          </p>
+        </details>
+        <details>
+          <summary>一小时一定能上线吗？需要多少钱？</summary>
+          <p>
+            一小时是账号授权、内容和 DNS
+            就绪时的操作目标。域名按注册商报价续费。低流量静态站可以从免费额度起步，构建时长、额外服务和模型调用可能产生费用。证书、DNS
+            传播和审核可能需要更久。
+          </p>
+        </details>
+        <details>
+          <summary>每天都会发布新文章吗？</summary>
+          <p>
+            系统每天检查已审核文章的日期，内容没变就跳过。选题是草稿，需要提供可靠来源并审核后才能排期。可以一次准备多天内容。
+          </p>
+        </details>
+        <details>
+          <summary>能让 Google 收录、让 AI 推荐吗？</summary>
+          <p>
+            工具生成可抓取的 HTML、结构化数据和站点地图。还要检查 Cloudflare
+            是否放行搜索爬虫。收录、排名与引用由各平台决定。
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="wrap"><b>HourKit</b><a href="#top">回到顶部 ↑</a></footer>
+  </body>
+</html>
