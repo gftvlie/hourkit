@@ -1,0 +1,21 @@
+{
+  "name": "hourkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "demo": "node scripts/serve.mjs demo",
+    "init": "node scripts/cli.mjs init",
+    "plan": "node scripts/cli.mjs plan",
+    "build": "node scripts/cli.mjs build",
+    "preview": "npm run build && node scripts/serve.mjs dist",
+    "zone": "node scripts/cli.mjs zone",
+    "github": "node scripts/cli.mjs github",
+    "google": "node scripts/cli.mjs google",
+    "deploy": "node scripts/cli.mjs deploy",
+    "verify": "node scripts/cli.mjs verify",
+    "test": "node --test"
+  },
+  "devDependencies": { "wrangler": "4.173.1" }
+}
